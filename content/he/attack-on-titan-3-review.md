@@ -10,6 +10,11 @@ image: img/posts/attack-on-titan-3-hero.webp
 image_alt: "צילום מסך מ-Attack on Titan 3: ארן עם להבים שלופים וציוד תמרון אנכי, כפוף מול הפנים הענקיות וחסרות העור של הטיטאן הענק, עם עשן ואש מאחור"
 image_credit: "תמונה: Koei Tecmo"
 image_credit_url: "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/"
+source_links:
+  - "https://noisypixel.net/attack-on-titan-3-review/"
+  - "https://www.impulsegamer.com/attack-on-titan-3-pc-review/"
+  - "https://www.invenglobal.com/articles/26231/40-hours-for-the-main-story-alone-attack-on-titan-3-covers-full-original-narrative"
+  - "https://dengekionline.com/article/202610/91596"
 ---
 
 לכל משחקי Attack on Titan עד היום הייתה אותה בעיה. לעוף בין הבניינים עם ציוד התמרון ולחתוך טיטאנים בעורף תמיד היה כיף, אבל הסיפור נעצר בדיוק איפה שהאנימה הייתה באותו רגע. שיחקתם חלק מהעלילה, ואז חיכיתם להמשך.
@@ -79,7 +84,7 @@ image_credit_url: "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_
 
 ## כמה זמן זה לוקח
 
-תלוי כמה עמוק נכנסים. מי שרץ רק על העלילה הראשית יסיים בערך ב-26 שעות. עם מערכות היחידה והמסעות, תחשבו על בערך 50. זה הרבה משחק בשביל המחיר.
+תלוי כמה עמוק נכנסים. המפיק הידאו סוזוקי מעריך שהעלילה הראשית לבדה לוקחת בערך 30 עד 40 שעות, ו-60 עד 70 שעות ויותר למי שמשלים הכול, כולל תוכן הצד והמסעות מחוץ לחומות. מי שממהר יסיים מהר יותר: המבקר של Noisy Pixel הגיע לכתוביות אחרי כ-26 שעות, תוך שהוא מדלג על הרבה משימות צד ומשימות היכרות. זה הרבה משחק בשביל המחיר.
 
 ## מחירים וגרסאות
 

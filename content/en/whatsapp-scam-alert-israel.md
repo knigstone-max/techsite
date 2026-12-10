@@ -14,6 +14,10 @@ source_links:
   - "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
   - "https://www.macrumors.com/2026/12/08/whatsapp-rolls-out-scam-alert-on-device/"
   - "https://www.gadgety.co.il/374452/whatsapp-scam-alert-launched/"
+  - "https://faq.whatsapp.com/1238612517047244"
+  - "https://faq.whatsapp.com/3307102709559968"
+  - "https://faq.whatsapp.com/1920866721452534"
+  - "https://www.gov.il/he/service/cyber-event-report"
 ---
 
 A number you don't know writes that a parcel is stuck until you pay a small fee. Or someone offers a job that pays well for very little work, as long as you transfer a "registration fee" first. Most of us have had a message like that on WhatsApp, and the scammers are betting you'll be too busy to look twice.
@@ -38,19 +42,19 @@ Not yet. Meta says it is starting **in countries where English is widely spoken*
 
 ## What you can turn on today
 
-Meta itself points to other protections that already work in Israel. They don't stop every scam, but they make you a much harder target:
+Meta itself points to several of these protections, and they already work in Israel. They don't stop every scam, but they make you a much harder target:
 
 ![WhatsApp protections you can turn on today: Scam Alert in Settings, Account, Scam Alert; silencing unknown callers; controlling who can add you to groups; two-step verification; Privacy Checkup; and the rule that a bank, delivery company or relative with a new number never needs your verification code](img/posts/whatsapp-scam-alert-steps-en.webp "What it does and what you can switch on now. Graphic: TechSite")
 
 - **Silence unknown callers**: Settings > Privacy > Calls. Calls from numbers you don't know won't ring, but they still show up in your call list
 - **Who can add you to groups**: Settings > Privacy > Groups. Choose "My contacts" instead of "Everyone", so nobody can drop you into a fake "investment group"
-- **Two-step verification**: Settings > Account > Two-step verification. A PIN that keeps your account safe even if someone tricks you into giving them the SMS code
+- **Two-step verification**: Settings > Account > Two-step verification. A password (WhatsApp is replacing the old 6-digit PIN with one) that keeps your account safe even if someone tricks you into giving them the SMS code
 - **Privacy Checkup**: Settings > Privacy > Privacy checkup walks you through all of these in one place
 
-Menu names can differ slightly between Android and iPhone.
+Menu names can differ slightly between Android and iPhone. On some iPhone versions, Settings sits under the You tab.
 
 ## One rule that doesn't need an app
 
-A bank, a delivery company or a relative "with a new number" will never need your verification code or an urgent transfer. If someone asks, stop and check through a channel you already know: call the bank yourself, or call your relative on their old number. If you've already been caught, Israel's National Cyber Directorate has a free hotline at 119.
+A bank, a delivery company or a relative "with a new number" will never need your verification code or an urgent transfer. If someone asks, stop and check through a channel you already know: call the bank yourself, or call your relative on their old number. If you've already been caught, you can report it to the National Cyber Directorate's 119 center, which runs 24/7 and takes reports of phishing, impersonation and hijacked WhatsApp accounts. It doesn't replace a police report, so if you lost money, report it to the police too.
 
 Scam Alert is a good idea, and it's nice to see the check done on the phone rather than on a server. Until it speaks Hebrew, the settings above and a bit of suspicion are the best protection you have.

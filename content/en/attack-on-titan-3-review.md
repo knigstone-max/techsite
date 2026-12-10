@@ -10,6 +10,11 @@ image: img/posts/attack-on-titan-3-hero.webp
 image_alt: "Attack on Titan 3 screenshot: Eren with drawn blades and ODM gear crouches in front of the huge, skinless face of the Colossal Titan, with smoke and fire behind"
 image_credit: "Image: Koei Tecmo"
 image_credit_url: "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/"
+source_links:
+  - "https://noisypixel.net/attack-on-titan-3-review/"
+  - "https://www.impulsegamer.com/attack-on-titan-3-pc-review/"
+  - "https://www.invenglobal.com/articles/26231/40-hours-for-the-main-story-alone-attack-on-titan-3-covers-full-original-narrative"
+  - "https://dengekionline.com/article/202610/91596"
 ---
 
 Every Attack on Titan game so far has had the same problem. Flying between buildings with ODM gear and cutting Titans at the nape was always fun, but the story stopped wherever the anime had got to at the time. You'd play a chunk of the saga and then wait for a sequel.
@@ -79,7 +84,7 @@ Koei Tecmo released two updates on December 7, Ver01.01.00 and Ver01.02.00, with
 
 ## How long it is
 
-It depends on how deep you go. Rushing the main story takes around 26 hours. With the squad systems and the expeditions, expect around 50. That's a lot of game for the price.
+It depends on how deep you go. Producer Hideo Suzuki puts the main story alone at around 30 to 40 hours, and 60 to 70 hours or more if you go for everything, including the side content and the expeditions beyond the Walls. Rushing gets you there faster: Noisy Pixel's reviewer reached the credits in about 26 hours while skipping many bonding and side missions. That's a lot of game for the price.
 
 ## Prices and versions
 
