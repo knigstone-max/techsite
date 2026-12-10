@@ -10,11 +10,6 @@ image: img/posts/attack-on-titan-3-hero.webp
 image_alt: "Attack on Titan 3 screenshot: Eren with drawn blades and ODM gear crouches in front of the huge, skinless face of the Colossal Titan, with smoke and fire behind"
 image_credit: "Image: Koei Tecmo"
 image_credit_url: "https://store.steampowered.com/app/2916700/Attack_on_Titan_3_AOT_3/"
-source_links:
-  - "https://noisypixel.net/attack-on-titan-3-review/"
-  - "https://www.impulsegamer.com/attack-on-titan-3-pc-review/"
-  - "https://www.invenglobal.com/articles/26231/40-hours-for-the-main-story-alone-attack-on-titan-3-covers-full-original-narrative"
-  - "https://dengekionline.com/article/202610/91596"
 ---
 
 Every Attack on Titan game so far has had the same problem. Flying between buildings with ODM gear and cutting Titans at the nape was always fun, but the story stopped wherever the anime had got to at the time. You'd play a chunk of the saga and then wait for a sequel.
